@@ -8,6 +8,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Download Dear ImGui
+        run: git clone --depth 1 --branch v1.91.5 https://github.com/ocornut/imgui.git app/src/main/cpp/imgui
       - uses: actions/setup-java@v4
         with:
           java-version: '17'
@@ -21,5 +23,5 @@ jobs:
         run: gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with:
-          name: MIRAJ-511-v0.1-APK
+          name: MIRAJ-511-v0.2-ImGui-APK
           path: app/build/outputs/apk/debug/app-debug.apk

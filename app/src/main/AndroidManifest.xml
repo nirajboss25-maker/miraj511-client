@@ -6,6 +6,7 @@
         android:hasCode="false">
         <activity
             android:name="android.app.NativeActivity"
+            android:screenOrientation="sensorLandscape"
             android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
             android:configChanges="orientation|keyboardHidden|screenSize"
             android:exported="true">
